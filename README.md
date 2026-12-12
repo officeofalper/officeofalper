@@ -14,7 +14,7 @@ High school student at Yüksel-İlhan Alanyalı Science High School, Istanbul (g
 
 ## Computational projects
 
-Four small projects that turn specific claims from the reviews above into something
+Five small projects that turn specific claims from the reviews above into something
 measurable. None is experimental work and none is a new finding; each has an English
 write-up and an interactive page that runs in the browser.
 
