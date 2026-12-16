@@ -4,9 +4,11 @@ High school student at Yüksel-İlhan Alanyalı Science High School, Istanbul (g
 
 ## Research
 
-- **Research Intern**, DeMirci Laboratory, Koç University, Istanbul (Jul–Aug 2026): crystallization of SIRT family proteins, protein expression and purification, SDS-PAGE and Western blotting, structure analysis in PyMOL.
+- **Research Intern**, DeMirci Laboratory, Koç University, Istanbul (Jul–Aug 2026): assisted a PhD student, under supervision, with crystallization of SIRT family proteins — screening plates, protein expression and purification, SDS-PAGE and Western blotting, structure analysis in PyMOL.
 
 ## Publications
+
+Three literature reviews, not experimental studies, and not peer-reviewed.
 
 - Ozturk, A. (2026). Metabolic Reprogramming in Cancer Cells: Investigating How Altered Glucose, Lipid, and Amino Acid Metabolism Supports Tumor Growth. *Next Frontier For Life Sciences and AI*. https://doi.org/10.62802/nflsai.94
 - Ozturk, A. (2026). Immunometabolism: How Metabolic Reprogramming Controls Immune Cell Activation and Function. *Next Frontier For Life Sciences and AI*. https://doi.org/10.62802/nflsai.93
