@@ -4,7 +4,7 @@ High school student at Yüksel-İlhan Alanyalı Science High School, Istanbul (g
 
 ## Research
 
-- **Research Intern**, DeMirci Laboratory, Koç University, Istanbul (Jul–Aug 2026): assisted a PhD student, under supervision, with crystallization of SIRT family proteins — screening plates, protein expression and purification, SDS-PAGE and Western blotting, structure analysis in PyMOL.
+- **Research Intern**, DeMirci Laboratory, Koç University, Istanbul (Jul–Aug 2026): assisted a PhD student, under supervision, on the crystallization of SIRT2 — set up and tracked 30 screening plates; observed protein expression and purification, SDS-PAGE and Western blotting; analysed solved structures in PyMOL.
 
 ## Publications
 
