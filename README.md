@@ -25,7 +25,7 @@ write-up and an interactive page that runs in the browser.
 - **[binding-affinity-leakage](https://github.com/officeofalper/binding-affinity-leakage)** — How much of an affinity model's reported accuracy survives an honest test set. [Live](https://officeofalper.github.io/binding-affinity-leakage/web/)
 - **[sirt-docking](https://github.com/officeofalper/sirt-docking)** — Induced fit in SIRT2: when the input you give a docking program cannot support a correct answer. [Live](https://officeofalper.github.io/sirt-docking/web/)
 - **[hsp90-docking](https://github.com/officeofalper/hsp90-docking)** — Testing the rule from the study above on a second target. It did not survive: a control I ran afterwards showed the apparent confirmation was an artefact of which waters each crystallographer had modelled. The superseded sections are marked rather than deleted. [Live](https://officeofalper.github.io/hsp90-docking/web/)
-- **[mmgbsa-rescoring](https://github.com/officeofalper/mmgbsa-rescoring)** — Was the scoring function the weak link? Rescoring the SIRT2 poses with molecular mechanics and implicit solvent puts the right structure first, but by less than the method's own scatter. [Live](https://officeofalper.github.io/mmgbsa-rescoring/web/)
+- **[mmgbsa-rescoring](https://github.com/officeofalper/mmgbsa-rescoring)** — Was the scoring function the weak link? The first answer was withdrawn in December 2026 — the rescoring kept the ninth-ranked pose instead of the top one, so its numbers describe poses the study never selected. Being re-run. [Live](https://officeofalper.github.io/mmgbsa-rescoring/web/)
 
 ## Tools
 
